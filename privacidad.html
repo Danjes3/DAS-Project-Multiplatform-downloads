@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad — DAS Project</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      color: #e8e8e8;
+      min-height: 100vh;
+      padding: 2rem 1rem 4rem;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #0f0f1a;
+      border: 1px solid #2a2a3a;
+      border-radius: 14px;
+      padding: 2rem;
+    }
+    .back-link {
+      display: inline-block;
+      margin-bottom: 1.5rem;
+      color: #8a9eff;
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+    .back-link:hover { text-decoration: underline; }
+    h1 { font-size: 1.85rem; margin-bottom: 0.5rem; color: #ffffff; }
+    .meta { font-size: 0.9rem; color: #8a8a9a; margin-bottom: 1.75rem; border-bottom: 1px solid #2a2a3a; padding-bottom: 1rem; }
+    h2 { font-size: 1.25rem; margin-top: 2rem; margin-bottom: 0.75rem; color: #a9b8ff; }
+    h3 { font-size: 1.05rem; margin-top: 1.2rem; margin-bottom: 0.5rem; color: #d0d7ff; }
+    p { margin-bottom: 0.9rem; color: #d8d8e4; }
+    ul { margin-left: 1.4rem; margin-bottom: 1rem; color: #d8d8e4; }
+    li { margin-bottom: 0.45rem; }
+    .summary-box {
+      background: #16182c;
+      border-left: 4px solid #3DDC84;
+      border-radius: 8px;
+      padding: 1.15rem 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+    .summary-box h2 { margin-top: 0; color: #8ff2b9; }
+    .disclaimer {
+      margin-top: 2rem;
+      padding: 1rem;
+      background: #1c192b;
+      border: 1px solid #3a345c;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      color: #b8b8cc;
+      font-style: italic;
+    }
+    a { color: #8a9eff; }
+    code {
+      background: #1d1f33;
+      padding: 0.12rem 0.38rem;
+      border-radius: 4px;
+      font-size: 0.88em;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a class="back-link" href="index.html">← Volver a descargas</a>
+
+    <h1>Política de Privacidad</h1>
+    <div class="meta">
+      <strong>Producto:</strong> DAS (Danjes Assistant Study) ·
+      <strong>Última actualización:</strong> 30 de noviembre de 2026 ·
+      <strong>Responsable:</strong> Danjesp / Danjes ("el Desarrollador")<br>
+      <strong>Alcance:</strong> <strong>DAS Project Pro</strong> (Android), <strong>DAS Multiplatform</strong> (macOS y Windows) y servidor relay <code>das-relay</code>.
+    </div>
+
+    <div class="summary-box">
+      <h2>Resumen en Lenguaje Sencillo</h2>
+      <ul>
+        <li><strong>Tus datos son locales:</strong> PDFs, documentos Office, escaneos OCR, notas, grabaciones de voz, consultas de IA local (RAG) y registros de <strong>Contabilidad Personal</strong> se procesan y almacenan únicamente en tu dispositivo. Nosotros no los vemos ni los recibimos.</li>
+        <li><strong>Cero rastreo y cero telemetría:</strong> DAS no incluye publicidad, analítica de uso ni envío automático de reportes de fallos.</li>
+        <li><strong>Quark Chat cifrado E2EE:</strong> Tus mensajes y archivos se cifran antes de salir del dispositivo. Nuestro relay (<code>wss://das-relay.onrender.com</code>) es un buzón temporal ciego (máximo 14 días) que solo ve sobres cifrados y metadatos técnicos mínimos (<code>das_code</code>, alias <code>@handle</code> opcional e IP en memoria anti-abuso).</li>
+        <li><strong>Consultas online opcionales:</strong> Solo cuando tú lo activas (descargar modelos GGUF, bajar textos papales/liturgia o usar diccionario/traducción online), la app conecta directamente con esos servicios externos.</li>
+      </ul>
+    </div>
+
+    <h2>1. Arquitectura Local-First y Ausencia de Telemetría</h2>
+    <p>DAS está diseñada bajo el principio de <strong>privacidad desde el diseño y por defecto</strong> (art. 25 del GDPR).</p>
+    <h3>Datos que NO recopilamos ni enviamos a servidores del Desarrollador:</h3>
+    <ul>
+      <li>Archivos PDF, documentos Word/Excel/PowerPoint/ODT/CSV, imágenes escaneadas ni texto extraído por OCR (Tesseract 5, ML Kit local o PaddleOCR).</li>
+      <li>Prompts, historial y bases vectoriales del motor RAG / <code>llama.cpp</code> / Ollama (<code>localhost:11434</code>).</li>
+      <li>Grabaciones de voz (<code>.wav</code>), transcripciones de audio ni lecturas en voz alta (TTS).</li>
+      <li><strong>Notas D.A.S.</strong>, recordatorios/alarmas locales ni registros financieros de <strong>Contabilidad Personal</strong>.</li>
+      <li>Transferencias directas entre dispositivos propios mediante <strong>DAS Sinc (Wi-Fi LAN P2P)</strong>.</li>
+    </ul>
+    <p>
+      <strong>Sin telemetría ni informes de fallos:</strong> DAS no integra SDKs de analítica comportamental, seguimiento publicitario ni reporte automático de errores (<em>crash reports</em>). Si en futuras versiones se ofreciera diagnóstico de fallos, sería estrictamente opcional (<em>opt-in</em>), consentido y anónimo.
+    </p>
+
+    <h2>2. Tratamiento en Quark Chat (Mensajería Cifrada E2EE)</h2>
+    <p>Cuando utilizas <strong>Quark Chat</strong> fuera de tu red Wi-Fi local (mDNS):</p>
+    <ul>
+      <li><strong>Cifrado de extremo a extremo:</strong> Mensajes, adjuntos y notas de voz se cifran localmente con <strong>Libsodium</strong> (Ed25519 + X25519 + XChaCha20-Poly1305) antes de enviarse. Ni el Desarrollador ni el relay tienen acceso al texto en claro.</li>
+      <li><strong>Datos técnicos en <code>wss://das-relay.onrender.com</code>:</strong> El servidor almacena temporalmente los sobres cifrados opacos hasta su entrega o por un máximo de <strong>14 días (336 horas)</strong>. Guarda tu <code>das_code</code> derivado de tu clave pública y, <strong>solo si registras voluntariamente un alias</strong>, tu <code>@handle</code>, nombre visible y clave pública. La dirección IP se trata temporalmente en memoria para control de conexiones y prevención de abusos (<em>rate limiting</em>).</li>
+      <li><strong>Relays públicos Nostr (opcionales):</strong> Si se utilizan relays públicos Nostr (<code>relay.damus.io</code>, <code>nos.lol</code>, <code>relay.primal.net</code>), los sobres cifrados se envían encapsulados con claves efímeras <code>secp256k1</code> desechables hacia nodos de terceros ajenos al Desarrollador.</li>
+    </ul>
+
+    <h2>3. Conexiones Opcionales a Servicios de Terceros</h2>
+    <p>Únicamente cuando tú inicias manualmente una acción online, DAS realiza peticiones HTTPS directas a terceros:</p>
+    <ul>
+      <li><strong>Descarga de modelos de IA:</strong> Hugging Face (<code>huggingface.co</code>).</li>
+      <li><strong>Documentos Papales y Liturgia del Día:</strong> <code>vatican.va</code>, <code>chiesacattolica.it</code>, <code>api.aelf.org</code>, <code>dominicos.org</code>, <code>universalis.com</code>, <code>feed.evangelizo.org</code> y búsqueda opcional en <code>html.duckduckgo.com</code>.</li>
+      <li><strong>Diccionario y Traducción online:</strong> <code>api.dictionaryapi.dev</code>, <code>wiktionary.org</code>, <code>wikipedia.org</code>, <code>kaikki.org</code>, <code>freedict.org</code>, <code>translate.googleapis.com</code> y <code>api.mymemory.translated.net</code>.</li>
+      <li><strong>Donaciones voluntarias:</strong> Al pulsar el enlace de apoyo se abre externamente <a href="https://paypal.me/danjesp3" target="_blank" rel="noopener noreferrer">PayPal</a> bajo sus propias políticas.</li>
+    </ul>
+
+    <h2>4. Permisos del Dispositivo y Finalidad</h2>
+    <ul>
+      <li><strong>Cámara:</strong> escaneo de documentos y lectura de códigos QR (Quark Chat / DAS Sinc).</li>
+      <li><strong>Micrófono:</strong> grabación de notas de voz locales (<code>.wav</code>) y asistente de voz offline.</li>
+      <li><strong>Almacenamiento / Archivos:</strong> lectura, edición y guardado de documentos y modelos elegidos por ti.</li>
+      <li><strong>Wi-Fi / Dispositivos cercanos (mDNS):</strong> descubrimiento y sincronización LAN P2P (sin rastreo GPS).</li>
+      <li><strong>Notificaciones, Alarmas Exactas y Servicio en Primer Plano:</strong> recordatorios locales, audio TTS en segundo plano y avisos de mensajes entrantes.</li>
+    </ul>
+
+    <h2>5. Bases Legales (GDPR)</h2>
+    <p>Para usuarios del Espacio Económico Europeo (EEE) y Reino Unido, el tratamiento técnico mínimo en red se ampara en el Artículo 6.1 del GDPR:</p>
+    <ul>
+      <li><strong>Ejecución del servicio (Art. 6.1.b):</strong> enrutamiento cifrado temporal en Quark Chat y gestión de <code>@handle</code> cuando el usuario utiliza el chat por internet.</li>
+      <li><strong>Consentimiento (Art. 6.1.a):</strong> activación voluntaria de descargas/consultas externas y concesión de permisos del dispositivo.</li>
+      <li><strong>Interés legítimo (Art. 6.1.f):</strong> seguridad, estabilidad y prevención de ataques DoS/spam en <code>das-relay</code>.</li>
+    </ul>
+
+    <h2>6. Derechos Internacionales (GDPR y CCPA/CPRA)</h2>
+    <p>
+      <strong>GDPR (UE/EEE/Reino Unido):</strong> Puedes ejercer los derechos de acceso, rectificación, supresión, limitación, portabilidad y oposición respecto a un alias <code>@handle</code> o datos en cola de <code>das-relay</code>, así como reclamar ante tu autoridad de protección de datos (en España, la AEPD). Tus archivos locales puedes eliminarlos en cualquier momento desde la app o desinstalándola.
+    </p>
+    <p>
+      <strong>CCPA/CPRA (California, EE. UU.) y LATAM:</strong> El Desarrollador <strong>NO vende ni comparte</strong> información personal para publicidad ni intermediación de datos, ni lo ha hecho en los últimos 12 meses. Tienes derecho a conocer qué metadatos mínimos se procesan en <code>das-relay</code> y solicitar la eliminación de tu alias sin discriminación.
+    </p>
+
+    <h2>7. Conservación y Seguridad</h2>
+    <ul>
+      <li><strong>En tu dispositivo:</strong> los datos permanecen bajo tu control exclusivo; en Android el backup automático en la nube está desactivado (<code>allowBackup="false"</code>).</li>
+      <li><strong>En <code>das-relay</code>:</strong> las comunicaciones usan TLS (<code>wss://</code>) con autenticación criptográfica Ed25519 y los sobres cifrados pendientes se purgan tras su entrega o al cabo de <strong>14 días (336 horas)</strong>.</li>
+    </ul>
+
+    <h2>8. Menores de Edad</h2>
+    <p>
+      DAS no está dirigida a menores de <strong>16 años</strong> (o <strong>13 años</strong> con consentimiento parental verificable donde la ley lo permita). Si detectas el registro de un alias por un menor sin autorización, contáctanos para eliminarlo.
+    </p>
+
+    <h2>9. Cambios y Contacto</h2>
+    <p>
+      Podemos actualizar esta Política ante cambios técnicos o la futura publicación en Google Play Store. Para consultas o ejercicio de derechos, contáctanos mediante el repositorio oficial:
+      <a href="https://github.com/Danjes3/DAS-Project-Multiplatform-downloads" target="_blank" rel="noopener noreferrer">github.com/Danjes3/DAS-Project-Multiplatform-downloads</a>.
+    </p>
+
+    <div class="disclaimer">
+      Este documento es un borrador generado por IA y requiere revisión de un abogado cualificado antes de su publicación.
+    </div>
+  </div>
+</body>
+</html>
