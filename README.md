@@ -6,15 +6,15 @@
 
 ---
 
-## Descargas oficiales (v1.0.0.1.5)
+## Descargas oficiales (v1.0.0.1.7)
 
 Elige el instalador correspondiente a tu sistema operativo *(también puedes ver todos los archivos en [Releases → Latest](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest))*:
 
 | Plataforma | Edición | Descarga directa | Requisitos mínimos |
 | :--- | :--- | :--- | :--- |
-| **Android** | DAS Project Pro | [`DAS_Project_Pro-v1.0.0.1.5-release-signed.apk`](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS_Project_Pro-v1.0.0.1.5-release-signed.apk) | Android 8.0+ |
-| **macOS** | DAS Multiplatform | [`DAS.Project.Multiplatform-1.0.2.dmg`](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS.Project.Multiplatform-1.0.2.dmg) | macOS 12+ |
-| **Windows** | DAS Multiplatform | [`DAS.Project.Multiplatform-1.0.2.msi`](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS.Project.Multiplatform-1.0.2.msi) | Windows 10+ (64-bit) |
+| **Android** | Para celulares | [`DAS_Project_Pro-v1.0.0.1.7-release-signed.apk`](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS_Project_Pro-v1.0.0.1.7-release-signed.apk) | Android 8.0+ |
+| **macOS** | Computer MAC | [`DAS.Project.Multiplatform-1.0.2.dmg`](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS.Project.Multiplatform-1.0.2.dmg) | macOS 12+ |
+| **Windows** | Computer Windows | [`DAS.Project.Multiplatform-1.0.2.msi`](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS.Project.Multiplatform-1.0.2.msi) | Windows 10+ (64-bit) |
 
 > **Nota de instalación (macOS y Windows):** Los instaladores de escritorio de descarga directa no cuentan aún con firma comercial de Apple Developer / Microsoft Authenticode. En macOS, si aparece el aviso de desarrollador no verificado, abre la app desde *Ajustes del Sistema → Privacidad y seguridad → Abrir de todas formas*. En Windows SmartScreen, pulsa *Más información → Ejecutar de todas formas*. El APK de Android sí está firmado oficialmente con el certificado de lanzamiento de Danjesp.
 
@@ -82,7 +82,7 @@ Si las notas de la Release incluyen el código SHA-256, puedes comprobar que tu 
   ```
 - **Android / Linux:**
   ```bash
-  sha256sum "DAS_Project_Pro-v1.0.0.1.5-release-signed.apk"
+  sha256sum "DAS_Project_Pro-v1.0.0.1.7-release-signed.apk"
   ```
 
 ---
