@@ -1,22 +1,21 @@
 # DAS — Danjes Assistant Study
 
-**Plataforma integral de estudio, análisis documental, teología, ofimática y productividad diseñada con arquitectura Local-First.**
+Plataforma integral de estudio, análisis documental, teología, ofimática y productividad diseñada con arquitectura Local-First.
 
-🌐 **Página oficial de descargas:** [https://Danjes3.github.io/DAS-Project-Multiplatform-downloads/](https://Danjes3.github.io/DAS-Project-Multiplatform-downloads/)
+🌐 **Página oficial de descargas:** [https://Danjes3.github.io/DAS-Project-Multiplatform-downloads/](https://danjes3.github.io/DAS-Project-Multiplatform-downloads/)
 
----
-
-## Descargas oficiales (v1.0.0.1.7)
+## Descargas oficiales (v1.0.0.2.1)
 
 Elige el instalador correspondiente a tu sistema operativo *(también puedes ver todos los archivos en [Releases → Latest](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest))*:
 
 | Plataforma | Edición | Descarga directa | Requisitos mínimos |
 | :--- | :--- | :--- | :--- |
-| **Android** | Para celulares | [`DAS_Project_Pro-v1.0.0.1.7-release-signed.apk`](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS_Project_Pro-v1.0.0.1.7-release-signed.apk) | Android 8.0+ |
-| **macOS** | Computer MAC | [`DAS.Project.Multiplatform-1.0.2.dmg`](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS.Project.Multiplatform-1.0.2.dmg) | macOS 12+ |
-| **Windows** | Computer Windows | [`DAS.Project.Multiplatform-1.0.2.msi`](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS.Project.Multiplatform-1.0.2.msi) | Windows 10+ (64-bit) |
+| **Android** | Para celulares (DAS Pro) | [`DAS_Project_Pro-v1.0.0.2.1-release-signed.apk`](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS_Project_Pro-v1.0.0.2.1-release-signed.apk) | Android 8.0+ |
+| **Android** | Nexo Cuántico (v1.0.0) | [`nexo-cuantico-v1.0.0-signed.apk`](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/nexo-cuantico-v1.0.0-signed.apk) | Android 8.0+ |
+| **macOS** | Computer MAC | [`DAS.Project.Multiplatform-1.0.4.dmg`](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS.Project.Multiplatform-1.0.4.dmg) | macOS 12+ |
+| **Windows** | Computer Windows | [`DAS.Project.Multiplatform-1.0.4.msi`](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS.Project.Multiplatform-1.0.4.msi) | Windows 10+ (64-bit) |
 
-> **Nota de instalación (macOS y Windows):** Los instaladores de escritorio de descarga directa no cuentan aún con firma comercial de Apple Developer / Microsoft Authenticode. En macOS, si aparece el aviso de desarrollador no verificado, abre la app desde *Ajustes del Sistema → Privacidad y seguridad → Abrir de todas formas*. En Windows SmartScreen, pulsa *Más información → Ejecutar de todas formas*. El APK de Android sí está firmado oficialmente con el certificado de lanzamiento de Danjesp.
+> **Nota de instalación (macOS y Windows):** Los instaladores de escritorio de descarga directa no cuentan aún con firma comercial de Apple Developer / Microsoft Authenticode. En macOS, si aparece el aviso de desarrollador no verificado, abre la app desde *Ajustes del Sistema → Privacidad y seguridad → Abrir de todas formas*. En Windows SmartScreen, pulsa *Más información → Ejecutar de todas formas*. Los APK de Android sí están firmados oficialmente con el certificado de lanzamiento de Danjesp.
 
 ---
 
@@ -61,44 +60,25 @@ Elige el instalador correspondiente a tu sistema operativo *(también puedes ver
 ---
 
 ## Privacidad y Seguridad
-
 - **Local-First real:** tus documentos PDF, archivos Office, notas, grabaciones, consultas de IA local y registros de contabilidad se almacenan y procesan en tu propio dispositivo.
 - **Cero telemetría:** DAS no incluye rastreadores publicitarios, analítica de uso ni envío automático de informes de fallos.
 - **Transparencia de red:** las conexiones a internet ocurren únicamente si utilizas **Quark Chat** fuera de tu red Wi-Fi local (mediante sobres cifrados opacos E2EE) o si activas manualmente descargas de modelos de IA, textos litúrgicos/papales o consultas de diccionario/traducción online.
 
----
-
 ## Verificar integridad de las descargas (SHA-256)
-
 Si las notas de la Release incluyen el código SHA-256, puedes comprobar que tu archivo descargado no ha sido alterado:
-
-- **macOS:**
-  ```bash
-  shasum -a 256 "DAS.Project.Multiplatform-1.0.2.dmg"
-  ```
-- **Windows (Símbolo del sistema / CMD):**
-  ```bat
-  certutil -hashfile "DAS.Project.Multiplatform-1.0.2.msi" SHA256
-  ```
-- **Android / Linux:**
-  ```bash
-  sha256sum "DAS_Project_Pro-v1.0.0.1.7-release-signed.apk"
-  ```
-
----
+- **macOS:** `shasum -a 256 "DAS.Project.Multiplatform-1.0.4.dmg"`
+- **Windows (CMD):** `certutil -hashfile "DAS.Project.Multiplatform-1.0.4.msi" SHA256`
+- **Android (DAS Pro):** `sha256sum "DAS_Project_Pro-v1.0.0.2.1-release-signed.apk"`
+- **Android (Nexo Cuántico):** `sha256sum "nexo-cuantico-v1.0.0-signed.apk"`
 
 ## Apoya el desarrollo de DAS
+DAS ha sido creada por este humilde servidor dedicando muchísimas horas de trabajo, esfuerzo, dedicación y mucho cariño para que te pueda ser realmente útil en tu día a día.
 
-> DAS ha sido creada por este humilde servidor dedicando muchísimas horas de trabajo, esfuerzo, dedicación y mucho cariño para que te pueda ser realmente útil en tu día a día.
->
-> Es un proyecto independiente y gratuito. Si te ahorra tiempo, te ayuda a estudiar, organizar tus cuentas o simplemente valoras el trabajo que hay detrás, cualquier aporte —por pequeño que sea— ayuda a mantener los servidores activos, seguir mejorando la app y lanzar nuevas funciones. ¡Muchas gracias por tu apoyo!
+Es un proyecto independiente y gratuito. Si te ahorra tiempo, te ayuda a estudiar, organizar tus cuentas o simplemente valoras el trabajo que hay detrás, cualquier aporte —por pequeño que sea— ayuda a mantener los servidores activos, seguir mejorando la app y lanzar nuevas funciones. ¡Muchas gracias por tu apoyo!
 
-- **Colaborar vía PayPal:** [https://paypal.me/danjesp3](https://paypal.me/danjesp3)
-
----
+- **Colaborar vía PayPal:** https://paypal.me/danjesp3
 
 ## Documentación Legal
-
 Al descargar o utilizar la aplicación aceptas:
-- [Términos de Servicio y EULA](https://Danjes3.github.io/DAS-Project-Multiplatform-downloads/terminos.html)
-- [Política de Privacidad](https://Danjes3.github.io/DAS-Project-Multiplatform-downloads/privacidad.html)
+- [Términos de Servicio y EULA](https://danjes3.github.io/DAS-Project-Multiplatform-downloads/terminos.html)
+- [Política de Privacidad](https://danjes3.github.io/DAS-Project-Multiplatform-downloads/privacidad.html)
