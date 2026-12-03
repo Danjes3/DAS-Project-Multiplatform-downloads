@@ -4,14 +4,14 @@ Plataforma integral de estudio, análisis documental, teología, ofimática y pr
 
 🌐 **Página oficial de descargas:** [https://Danjes3.github.io/DAS-Project-Multiplatform-downloads/](https://danjes3.github.io/DAS-Project-Multiplatform-downloads/)
 
-## Descargas oficiales (v1.0.1.0)
+## Descargas oficiales (v1.0.1.1)
 
 Elige el instalador correspondiente a tu sistema operativo *(también puedes ver todos los archivos en [Releases → Latest](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest))*:
 
 | Plataforma | Edición | Descarga directa | Requisitos mínimos |
 | :--- | :--- | :--- | :--- |
-| **Android** | Para celulares (DAS Pro) | [`DAS_Project_Pro-v1.0.1.0-release-signed.apk`](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS_Project_Pro-v1.0.1.0-release-signed.apk) | Android 8.0+ |
-| **Android** | Nexo Cuántico (v1.0.0) | [`nexo-cuantico-v1.0.1.0-signed.apk`](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/nexo-cuantico-v1.0.1.0-signed.apk) | Android 8.0+ |
+| **Android** | Para celulares (DAS Pro) | [`DAS_Project_Pro-v1.0.1.1-release-signed.apk`](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS_Project_Pro-v1.0.1.1-release-signed.apk) | Android 8.0+ |
+| **Android** | Nexo Cuántico (v1.0.1.1) | [`nexo-cuantico-v1.0.1.1-signed.apk`](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/nexo-cuantico-v1.0.1.0-signed.apk) | Android 8.0+ |
 | **macOS** | Computer MAC | [`DAS.Project.Multiplatform-1.0.10.dmg`](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS.Project.Multiplatform-1.0.10.dmg) | macOS 12+ |
 | **Windows** | Computer Windows | [`DAS.Project.Multiplatform-1.0.10.msi`](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS.Project.Multiplatform-1.0.10.msi) | Windows 10+ (64-bit) |
 
