@@ -6,14 +6,14 @@ Plataforma integral de estudio, análisis documental, teología, ofimática y pr
 
 ---
 
-## Descargas oficiales (v1.0.1.1)
+## Descargas oficiales (v1.0.1.5)
 
 Elige el instalador correspondiente a tu sistema operativo (también puedes ver todos los archivos en [Releases → Latest](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest)):
 
 | Plataforma | Edición | Descarga directa | Requisitos mínimos |
 | :--- | :--- | :--- | :--- |
-| **Android** | Para celulares (**DAS Pro**) | [DAS_Project_Pro-1.0.1.1-release-signed.apk](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS_Project_Pro-1.0.1.1-release-signed.apk) | Android 8.0+ |
-| **Android** | **Nexo Cuántico (v1.0.1.1)** | [nexo-cuantico-v1.0.1.1-signed.apk](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/nexo-cuantico-v1.0.1.1-signed.apk) | Android 8.0+ |
+| **Android** | Para celulares (**DAS Pro**) | [DAS_Project_Pro-1.0.1.6-release-signed.apk](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS_Project_Pro-1.0.1.6-release-signed.apk) | Android 8.0+ |
+| **Android** | **Nexo Cuántico (v1.0.1.6)** | [nexo-cuantico-v1.0.1.6-signed.apk](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/nexo-cuantico-v1.0.1.1-signed.apk) | Android 8.0+ |
 | **macOS** | Computer MAC | [DAS Project Multiplatform-1.0.10.dmg](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS%20Project%20Multiplatform-1.0.10.dmg) | macOS 12+ |
 | **Windows** | Computer Windows | [DAS.Project.Multiplatform-1.0.10.msi](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS.Project.Multiplatform-1.0.10.msi) | Windows 10+ (64-bit) |
 
@@ -74,8 +74,8 @@ Elige el instalador correspondiente a tu sistema operativo (también puedes ver 
 Si las notas de la Release incluyen el código SHA-256, puedes comprobar que tu archivo descargado no ha sido alterado:
 * **macOS:** `shasum -a 256 "DAS Project Multiplatform-1.0.10.dmg"`
 * **Windows (CMD):** `certutil -hashfile "DAS.Project.Multiplatform-1.0.10.msi" SHA256`
-* **Android (DAS Pro):** `sha256sum "DAS_Project_Pro-1.0.1.1-release-signed.apk"`
-* **Android (Nexo Cuántico):** `sha256sum "nexo-cuantico-v1.0.1.1-signed.apk"`
+* **Android (DAS Pro):** `sha256sum "DAS_Project_Pro-1.0.1.6-release-signed.apk"`
+* **Android (Nexo Cuántico):** `sha256sum "nexo-cuantico-v1.0.1.6-signed.apk"`
 
 ---
 
