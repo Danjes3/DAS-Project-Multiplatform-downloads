@@ -6,7 +6,7 @@ Plataforma integral de estudio, análisis documental, teología, ofimática y pr
 
 ---
 
-## Descargas oficiales (v1.0.1.5)
+## Descargas oficiales (v1.0.1.6)
 
 Elige el instalador correspondiente a tu sistema operativo (también puedes ver todos los archivos en [Releases → Latest](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest)):
 
