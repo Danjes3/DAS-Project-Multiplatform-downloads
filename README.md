@@ -6,16 +6,16 @@ Plataforma integral de estudio, análisis documental, teología, ofimática y pr
 
 ---
 
-## Descargas oficiales (v1.0.1.6)
+## Descargas oficiales (v1.0.3.2)
 
 Elige el instalador correspondiente a tu sistema operativo (también puedes ver todos los archivos en [Releases → Latest](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest)):
 
 | Plataforma | Edición | Descarga directa | Requisitos mínimos |
 | :--- | :--- | :--- | :--- |
-| **Android** | Para celulares (**DAS Pro**) | [DAS_Project_Pro-1.0.1.6-release-signed.apk](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS_Project_Pro-1.0.1.6-release-signed.apk) | Android 8.0+ |
-| **Android** | **Nexo Cuántico (v1.0.1.6)** | [nexo-cuantico-v1.0.1.6-signed.apk](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/nexo-cuantico-v1.0.1.1-signed.apk) | Android 8.0+ |
-| **macOS** | Computer MAC | [DAS Project Multiplatform-1.0.10.dmg](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS%20Project%20Multiplatform-1.0.10.dmg) | macOS 12+ |
-| **Windows** | Computer Windows | [DAS.Project.Multiplatform-1.0.10.msi](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS.Project.Multiplatform-1.0.10.msi) | Windows 10+ (64-bit) |
+| **Android** | Para celulares (**DAS Pro**) | [DAS_Project_Pro-1.0.3.2-release-signed.apk](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS_Project_Pro-1.0.3.2-release-signed.apk) | Android 8.0+ |
+| **Android** | **Nexo Cuántico (v1.0.1.6)** | [nexo-cuantico-v1.0.1.8-signed.apk](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/nexo-cuantico-v1.0.1.8-signed.apk) | Android 8.0+ |
+| **macOS** | Computer MAC | [DAS Project Multiplatform-1.0.32.dmg](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS%20Project%20Multiplatform-1.0.32.dmg) | macOS 12+ |
+| **Windows** | Computer Windows | [DAS.Project.Multiplatform-1.0.32.msi](https://github.com/Danjes3/DAS-Project-Multiplatform-downloads/releases/latest/download/DAS.Project.Multiplatform-1.0.32.msi) | Windows 10+ (64-bit) |
 
 > **Nota de instalación (macOS y Windows):** Los instaladores de escritorio de descarga directa no cuentan aún con firma comercial de Apple Developer / Microsoft Authenticode. En macOS, si aparece el aviso de desarrollador no verificado, abre la app desde *Ajustes del Sistema → Privacidad y seguridad → Abrir de todas formas*. En Windows SmartScreen, pulsa *Más información → Ejecutar de todas formas*. Los APK de Android sí están firmados oficialmente con el certificado de lanzamiento de Danjes Perez.
 
